@@ -1,0 +1,9 @@
+name: demo-123
+
+on : push
+
+job :
+  run on : ubuntu-latest
+  steps :
+    - name : run hello
+      run : echo "hello" 
