@@ -1,9 +1,11 @@
 name : demo-123
 
-on : push
+on : 
+  push :
 
-job :
-  run on : ubuntu-latest
-  steps :
-    - name : run hello
-      run : echo "hello" 
+jobs :
+  hello :
+    runs on : ubuntu-latest
+    steps :
+      - name : run hello
+        run : echo "hello" 
